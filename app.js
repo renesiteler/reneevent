@@ -7,6 +7,7 @@
   let targetWaDisplay = '+90 506 954 88 19';
   let targetWaDigits = '905069548819';
   let ga4MeasurementId = '';
+  let web3formsKey = 'aa1b9526-b807-4c88-9f91-2bca801c95fe';
 
   const I18N = {
     tr: {
@@ -317,6 +318,7 @@
         if (digits) targetWaDigits = digits;
       }
       if (json.contact.ga4Id) ga4MeasurementId = String(json.contact.ga4Id).trim();
+      if (json.contact.web3formsKey) web3formsKey = String(json.contact.web3formsKey).trim();
     }
 
     ['tr', 'en'].forEach((lang) => {
@@ -592,7 +594,7 @@
       const isNetlifyHosted = location.protocol === 'https:' ||
         (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1)$/i.test(location.hostname));
 
-      if (!endpoint && !isNetlifyHosted) {
+      if (!endpoint && !web3formsKey && !isNetlifyHosted) {
         if (status) {
           status.textContent = currentLang === 'en'
             ? `Local preview mode: no live server is active here. Use the buttons below to send directly to ${targetEmail} or WhatsApp.`
@@ -607,19 +609,51 @@
         submitBtn.setAttribute('aria-busy', 'true');
       }
       try {
-        const res = endpoint
-          ? await fetch(endpoint, { method: 'POST', body: data })
-          : await fetch('/', {
+        let ok = false;
+        if (endpoint) {
+          const res = await fetch(endpoint, { method: 'POST', body: data });
+          ok = res.ok;
+        } else if (web3formsKey) {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify({
+              access_key: web3formsKey,
+              subject: `RENE EVENT Teklif Talebi: ${data.get('company')}`,
+              from_name: String(data.get('contact') || data.get('company') || 'RENE EVENT Web'),
+              replyto: String(data.get('email') || ''),
+              botcheck: String(data.get('bot-field') || ''),
+              Kurum: String(data.get('company') || ''),
+              Yetkili: String(data.get('contact') || ''),
+              Eposta: String(data.get('email') || ''),
+              Telefon: String(data.get('phone') || '-'),
+              Hizmet: String(data.get('service') || ''),
+              'Tarih / Katilimci': String(data.get('scope') || '-'),
+              Detay: String(data.get('notes') || '-'),
+              KVKK: data.get('kvkk') ? 'Onaylandi' : 'Onaylanmadi'
+            })
+          });
+          const payload = await res.json().catch(() => ({}));
+          ok = res.ok && payload.success !== false;
+        } else {
+          const res = await fetch('/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
             body: new URLSearchParams(data).toString()
           });
+          ok = res.ok;
+        }
+
         if (status) {
-          status.textContent = res.ok
+          status.textContent = ok
             ? (currentLang === 'en' ? `Your quote request was sent to ${targetEmail}.` : `Teklif talebiniz ${targetEmail} ekibine başarıyla iletildi.`)
             : (currentLang === 'en' ? 'The server returned an error. Use email or WhatsApp below.' : 'Sunucu yanıt vermedi. Aşağıdaki e-posta veya WhatsApp seçeneğini kullanabilirsiniz.');
         }
-        if (res.ok) {
+        if (ok) {
+          if (handoff) handoff.hidden = true;
           form.reset();
           syncSelectedServiceSpec();
         } else if (handoff) {

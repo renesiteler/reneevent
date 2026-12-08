@@ -24,6 +24,9 @@ content:
           - name: ga4Id
             label: Google Analytics 4 Kimliği (G-XXXXXXXXXX)
             type: string
+          - name: web3formsKey
+            label: Web3Forms Erişim Anahtarı (Form Maili)
+            type: string
 
       - name: images
         label: Görseller (boş bırakılırsa varsayılan görsel kalır)
