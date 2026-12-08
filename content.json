@@ -2,20 +2,14 @@
   "contact": {
     "email": "info@reneevent.com",
     "whatsapp": "+90 506 954 88 19",
-    "ga4Id": "",
     "web3formsKey": "aa1b9526-b807-4c88-9f91-2bca801c95fe"
-  },
-  "images": {
-    "hero": "",
-    "showcase": "",
-    "production": ""
   },
   "tr": {
     "heroTitle": "Tek iş ortağı. Bütünleşik çözümler.",
     "heroLead": "Etkinlik, tasarım, baskı, promosyon ve kurumsal tedarik tek noktada.",
     "heroCaption": "Etkinlik, yaratıcı hizmetler ve kurumsal çözümler.",
     "aboutHeading": "Kurumsal süreçlerde tek ana yüklenici.",
-    "aboutBody": "Rene Event; uluslararası kuruluşlar, kamu kurumları, belediyeler, üniversiteler ve özel şirketler için organizasyon, tasarım, baskı ve tedariki tek sözleşmede yönetir.",
+    "aboutBody": "Rene Event uluslararası kuruluşlar, kamu kurumları, belediyeler, üniversiteler ve özel şirketler için organizasyon, tasarım, baskı ve tedariki tek sözleşmede yönetir.",
     "aboutCaption": "Tasarım, baskı ve üretim süreçleri lisanslı iş ortaklarıyla yürütülür.",
     "servicesHeading": "Sekiz temel hizmet alanı.",
     "servicesLead": "Toplantı organizasyonundan kurumsal tedarike tüm ihtiyaçlar tek listede.",
