@@ -1,0 +1,180 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: site_content
+    label: Site İçeriği (TR / EN)
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: contact
+        label: İletişim ve Analitik
+        type: object
+        fields:
+          - name: email
+            label: Kurumsal E-posta
+            type: string
+            required: true
+          - name: whatsapp
+            label: WhatsApp Numarası
+            type: string
+            required: true
+          - name: ga4Id
+            label: Google Analytics 4 Kimliği (G-XXXXXXXXXX)
+            type: string
+
+      - name: images
+        label: Görseller (boş bırakılırsa varsayılan görsel kalır)
+        type: object
+        fields:
+          - name: hero
+            label: Ana Görsel (16:10)
+            type: image
+          - name: showcase
+            label: Sahne ve Prodüksiyon Görseli (21:9)
+            type: image
+          - name: production
+            label: Hakkımızda / Üretim Görseli (4:3)
+            type: image
+
+      - name: tr
+        label: Türkçe İçerik (TR)
+        type: object
+        fields:
+          - name: heroTitle
+            label: Ana Başlık
+            type: string
+          - name: heroLead
+            label: Ana Alt Metin
+            type: string
+          - name: heroCaption
+            label: Ana Görsel Açıklaması
+            type: string
+          - name: aboutHeading
+            label: Hakkımızda Başlığı
+            type: string
+          - name: aboutBody
+            label: Hakkımızda Metni
+            type: text
+          - name: aboutCaption
+            label: Hakkımızda Görsel Açıklaması
+            type: string
+          - name: servicesHeading
+            label: Hizmetler Başlığı
+            type: string
+          - name: servicesLead
+            label: Hizmetler Alt Metni
+            type: string
+          - name: services
+            label: Hizmet Listesi (8 Alan)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Hizmet Adı
+                type: string
+              - name: desc
+                label: Kısa Açıklama
+                type: string
+          - name: showcaseHeading
+            label: Sahne Bölümü Başlığı
+            type: string
+          - name: showcaseLead
+            label: Sahne Bölümü Alt Metni
+            type: string
+          - name: showcaseCap1
+            label: Sahne Sol Not
+            type: string
+          - name: showcaseCap2
+            label: Sahne Sağ Not
+            type: string
+          - name: quoteHeading
+            label: Teklif Formu Başlığı
+            type: string
+          - name: quoteLead
+            label: Teklif Formu Alt Metni
+            type: string
+          - name: contactHeading
+            label: İletişim Başlığı
+            type: string
+          - name: contactLead
+            label: İletişim Alt Metni
+            type: string
+          - name: contactScope
+            label: Kapsam Metni
+            type: string
+          - name: footerPositioning
+            label: Alt Bilgi Sloganı
+            type: string
+
+      - name: en
+        label: İngilizce İçerik (EN)
+        type: object
+        fields:
+          - name: heroTitle
+            label: Hero Title
+            type: string
+          - name: heroLead
+            label: Hero Lead
+            type: string
+          - name: heroCaption
+            label: Hero Image Caption
+            type: string
+          - name: aboutHeading
+            label: About Heading
+            type: string
+          - name: aboutBody
+            label: About Text
+            type: text
+          - name: aboutCaption
+            label: About Image Caption
+            type: string
+          - name: servicesHeading
+            label: Services Heading
+            type: string
+          - name: servicesLead
+            label: Services Lead
+            type: string
+          - name: services
+            label: Services List (8 Items)
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Service Title
+                type: string
+              - name: desc
+                label: Short Description
+                type: string
+          - name: showcaseHeading
+            label: Showcase Heading
+            type: string
+          - name: showcaseLead
+            label: Showcase Lead
+            type: string
+          - name: showcaseCap1
+            label: Showcase Left Note
+            type: string
+          - name: showcaseCap2
+            label: Showcase Right Note
+            type: string
+          - name: quoteHeading
+            label: Quote Form Heading
+            type: string
+          - name: quoteLead
+            label: Quote Form Lead
+            type: string
+          - name: contactHeading
+            label: Contact Heading
+            type: string
+          - name: contactLead
+            label: Contact Lead
+            type: string
+          - name: contactScope
+            label: Coverage Text
+            type: string
+          - name: footerPositioning
+            label: Footer Positioning
+            type: string

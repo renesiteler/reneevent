@@ -1,0 +1,120 @@
+{
+  "contact": {
+    "email": "info@reneevent.com",
+    "whatsapp": "+90 506 954 88 19",
+    "ga4Id": ""
+  },
+  "images": {
+    "hero": "",
+    "showcase": "",
+    "production": ""
+  },
+  "tr": {
+    "heroTitle": "Tek iş ortağı. Bütünleşik çözümler.",
+    "heroLead": "Etkinlik, tasarım, baskı, promosyon ve kurumsal tedarik tek noktada.",
+    "heroCaption": "Etkinlik, yaratıcı hizmetler ve kurumsal çözümler.",
+    "aboutHeading": "Kurumsal süreçlerde tek ana yüklenici.",
+    "aboutBody": "Rene Event; uluslararası kuruluşlar, kamu kurumları, belediyeler, üniversiteler ve özel şirketler için organizasyon, tasarım, baskı ve tedariki tek sözleşmede yönetir.",
+    "aboutCaption": "Tasarım, baskı ve üretim süreçleri lisanslı iş ortaklarıyla yürütülür.",
+    "servicesHeading": "Sekiz temel hizmet alanı.",
+    "servicesLead": "Toplantı organizasyonundan kurumsal tedarike tüm ihtiyaçlar tek listede.",
+    "services": [
+      {
+        "title": "Toplantı ve konferans",
+        "desc": "Ulusal ve uluslararası kongreler, seminerler, çalıştaylar ve yönetim toplantıları."
+      },
+      {
+        "title": "Etkinlik organizasyonu",
+        "desc": "Kurumsal açılışlar, lansmanlar, fuar ve sergiler, ödül törenleri ve gala yemekleri."
+      },
+      {
+        "title": "Konaklama ve lojistik koordinasyonu",
+        "desc": "Otel, salon, bilet, transfer, araç kiralama ve catering koordinasyonu."
+      },
+      {
+        "title": "Grafik ve görsel tasarım",
+        "desc": "Kurumsal kimlik, katalog, broşür, rapor, afiş, sunum, ambalaj ve etkinlik görsel kimliği."
+      },
+      {
+        "title": "Matbaa ve baskı",
+        "desc": "Kitap, katalog, kartvizit, roll-up, bayrak, branda ve tekstil baskısı."
+      },
+      {
+        "title": "Promosyon ürünleri",
+        "desc": "Logolu tekstil, bez çanta, ajanda, kalem, termos, plaket ve kurumsal konferans kitleri."
+      },
+      {
+        "title": "Kırtasiye",
+        "desc": "Kurumsal ofis kırtasiyesi, sarf malzemeleri, eğitim materyalleri ve toplantı setleri."
+      },
+      {
+        "title": "Kurumsal tedarik",
+        "desc": "Bilgisayar ve elektronik ekipman, ofis mobilyası, iş kıyafetleri ve proje bazlı malzeme tedariki."
+      }
+    ],
+    "showcaseHeading": "Sahne, baskı ve görünürlük.",
+    "showcaseLead": "Konferans salonlarından baskı atölyelerine tüm uygulama sahada yönetilir.",
+    "showcaseCap1": "Ses, ışık, LED ekran, sahne ve simultane altyapı.",
+    "showcaseCap2": "Etkinlik fotoğrafçılığı, kurumsal film, baskı ve promosyon teslimi.",
+    "quoteHeading": "Kurumsal teklif talep formu.",
+    "quoteLead": "Seçtiğiniz hizmet alanı için talebinizi iletin, teklifinizi hazırlayalım.",
+    "contactHeading": "Teklif ve koordinasyon.",
+    "contactLead": "Etkinlik, ihale, baskı ve kurumsal tedarik projeleriniz için doğrudan ulaşın.",
+    "contactScope": "Ulusal ve uluslararası kurumsal projeler",
+    "footerPositioning": "Rene Event, Tek İş Ortağı, Bütünleşik Çözümler."
+  },
+  "en": {
+    "heroTitle": "One partner. Complete solutions.",
+    "heroLead": "Events, design, print, promotional items, and corporate supply in one place.",
+    "heroCaption": "Events, creative services and corporate solutions.",
+    "aboutHeading": "Single prime contractor for institutional delivery.",
+    "aboutBody": "Rene Event manages event organization, creative design, printing, and institutional procurement under a single agreement with vetted, licensed partners.",
+    "aboutCaption": "Design, print and production run through licensed partners.",
+    "servicesHeading": "Eight core service areas.",
+    "servicesLead": "From conference management to institutional supply in one structured list.",
+    "services": [
+      {
+        "title": "Meetings and conferences",
+        "desc": "National and international congresses, seminars, workshops, and executive meetings."
+      },
+      {
+        "title": "Event organization",
+        "desc": "Corporate openings, product launches, trade fairs, exhibitions, award ceremonies, and gala dinners."
+      },
+      {
+        "title": "Accommodation and logistics coordination",
+        "desc": "Hotels, conference halls, ticketing, transfers, car rental, and catering via licensed partners."
+      },
+      {
+        "title": "Graphic and visual design",
+        "desc": "Brand identity, catalogues, brochures, reports, posters, decks, packaging, and event identity."
+      },
+      {
+        "title": "Offset and digital printing",
+        "desc": "Books, catalogues, stationery, roll-ups, flags, banners, and textile printing."
+      },
+      {
+        "title": "Promotional products",
+        "desc": "Branded apparel, tote bags, planners, pens, thermoses, plaques, and conference kits."
+      },
+      {
+        "title": "Stationery",
+        "desc": "Corporate office stationery, consumables, training materials, and meeting supplies."
+      },
+      {
+        "title": "Corporate supply",
+        "desc": "Computers and electronics, office furniture, workwear, and project-based equipment procurement."
+      }
+    ],
+    "showcaseHeading": "Stage, print and visibility.",
+    "showcaseLead": "From conference halls to print workshops, execution runs on site.",
+    "showcaseCap1": "Audio, lighting, LED screens, staging, and simultaneous interpretation.",
+    "showcaseCap2": "Event photography, corporate films, print, and promotional delivery.",
+    "quoteHeading": "Corporate quote request form.",
+    "quoteLead": "Submit your requirements for your selected service and we will prepare a proposal.",
+    "contactHeading": "Tenders and project desk.",
+    "contactLead": "Reach our coordination desk for events, tenders, print, and institutional supply.",
+    "contactScope": "National and international corporate projects",
+    "footerPositioning": "Rene Event, One Partner. Complete Solutions."
+  }
+}
