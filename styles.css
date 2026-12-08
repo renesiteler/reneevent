@@ -235,11 +235,24 @@ a:hover {
   justify-self: center;
   display: inline-flex;
   align-items: center;
+  gap: var(--space-xs);
   min-height: 44px;
   padding-inline: var(--space-xs);
   font-size: var(--text-title);
   white-space: nowrap;
   text-decoration: none;
+}
+
+.brand-mark {
+  height: 32px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+@media (hover: hover) {
+  .wordmark:hover .brand-mark {
+    filter: invert(1);
+  }
 }
 
 .masthead__tools {
@@ -803,10 +816,27 @@ a:hover {
   border-top: var(--rule-bar) solid var(--color-rule);
 }
 
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.footer__mark {
+  height: clamp(2.75rem, 7vw, 5.5rem);
+  width: auto;
+  flex-shrink: 0;
+}
+
 .footer__mast {
   font-size: clamp(3rem, 8vw, 6.25rem);
   line-height: 0.96;
   color: var(--color-ink);
+}
+
+.footer__mast.wordmark {
+  padding-inline: 0;
+  min-height: auto;
 }
 
 .footer__bar {
@@ -922,13 +952,17 @@ a:hover {
 /* Responsive */
 @media (max-width: 60rem) {
   .masthead {
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto minmax(0, 1fr);
   }
 
   .wordmark {
     justify-self: start;
     grid-column: 1;
     grid-row: 1;
+  }
+
+  .brand-mark {
+    height: 28px;
   }
 
   .masthead__tools {
